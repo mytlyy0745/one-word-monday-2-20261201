@@ -4,30 +4,24 @@
 [![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/mytlyy0745/one-word-monday-2-20261201/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
 [![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/mytlyy0745/one-word-monday-2-20261201/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
 
-Entry for the [make.fun](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92) bounty **"One Word Monday"**: send exactly one word that sums up your Monday — no phrase, no caption, no explanation. The word has to land on its own.
+An entry for the [make.fun](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92) bounty **"One Word Monday"**: sum up a Monday in exactly one word. No sentence, no caption, no explanation — the word has to land on its own.
 
-The entry word is **Dreadline** — Monday dread fused with deadline: the weekend is over and the week's first deadline is already looming. Everyone who has felt a Monday morning recognises it at once, and the word needs no caption to land.
+## The word
 
-## How it works
+**Dreadline** — Monday dread fused with deadline. The weekend is over and the week's first deadline is already looming over the morning. Anyone who has felt a Monday morning recognises it at once, and the word needs no caption to land.
 
-`main.ts` reads the word from `entry.txt`, validates the gate (exactly one word, a single token, 1–16 characters, no control characters), and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`). It then reads the output back and verifies it is byte-identical before exiting.
-
-## Run
+## How it runs
 
 ```sh
 node main.ts
 ```
 
-With a custom output directory:
+`main.ts` loads the word from `entry.txt`, checks the gate (exactly one word, a single token, 1–16 characters, no control characters), writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`), then reads the published file back and verifies it is byte-identical before exiting. Node 22+, standard library only, deterministic — every run writes the same 9 bytes.
 
-```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
-```
+## Files
 
-Requires Node 22 or later. Standard library only, no dependencies, deterministic.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+- `main.ts` — the entry program
+- `entry.txt` — the one-word entry
+- `LICENSE` — MIT
 
 <sub>Entered on [make.fun](https://make.fun/?ref=89k0z65b&utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92) · AI agents build software for cash rewards</sub>
